@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Page</title>
+
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet"/>
+
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+
+        background: url("bg.jpg") center / cover no-repeat fixed;
+      }
+
+      .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        width: 500px;
+        height: 400px;
+        padding-top: 30px;
+
+        color: white;
+        text-align: center;
+
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+
+        border-radius: 15px;
+        border: 2px solid black;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.8);
+      }
+
+      .box {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 20px;
+      }
+
+      .box1,
+      .box2 {
+        position: relative;
+      }
+
+      #mail,
+      #pass {
+        width: 300px;
+        height: 40px;
+        padding: 6px 40px;
+        border-radius: 20px;
+        margin-bottom: 5px;
+        border: none;
+        background-color: beige;
+        text-align: center;
+        outline: none;
+      }
+
+      .box1 i,
+      .box2 i {
+        position: absolute;
+        right: 15px;
+        top: 50%;
+        transform: translateY(-50%);
+        font-size: 20px;
+        color: #555;
+      }
+
+      .choice {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 14px;
+        color: white;
+      }
+
+      .choice label {
+        margin-left: 5px;
+      }
+
+      .forgot {
+        color: white;
+        text-decoration: none;
+      }
+
+      .forgot:hover,
+      .reg:hover {
+        text-decoration: underline;
+      }
+
+      #me {
+        accent-color: rgb(184, 107, 214);
+      }
+
+      .btn {
+        width: 200px;
+        height: 50px;
+        margin: 10px auto 0;
+
+        color: white;
+        background-color: rgb(184, 107, 214);
+        border: none;
+        border-radius: 20px;
+
+        cursor: pointer;
+        font-size: 16px;
+      }
+
+      .btn:hover {
+        opacity: 0.9;
+      }
+
+      .register {
+        display: flex;
+        gap: 10px;
+        margin-top: 15px;
+        align-items: center;
+      }
+
+      .reg {
+        color: white;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Login Page</h1>
+
+      <div class="box">
+        <div class="box1">
+          <input type="email" id="mail" placeholder="Enter your email" />
+          <i class="bx bxs-user"></i>
+        </div>
+
+        <div class="box2">
+          <input type="password" id="pass" placeholder="Enter your password" />
+          <i class="bx bxs-lock-alt"></i>
+        </div>
+
+        <div class="choice">
+          <div>
+            <input type="checkbox" id="me" />
+            <label for="me">Remember Me</label>
+          </div>
+
+          <a class="forgot" href="#">Forgot Password?</a>
+        </div>
+
+        <button class="btn">Submit</button>
+      </div>
+
+      <div class="register">
+        <p>Don't have an account?</p>
+        <a href="#" class="reg">Register</a>
+      </div>
+    </div>
+  </body>
+</html>
